@@ -1,0 +1,8 @@
+{
+  "name": "Remix CyberShield 2.0",
+  "description": "An advanced cybersecurity platform for analyzing phishing links, malicious QR codes, and suspicious digital communication threats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
